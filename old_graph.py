@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import time
 
 class EEGAnalyzer:
-    def _init_(self, port='COM3', baud_rate=115200, buffer_size=1000):
+    def __init__(self, port='COM3', baud_rate=115200, buffer_size=1000):
         self.port = port
         self.baud_rate = baud_rate
         self.buffer_size = buffer_size
@@ -124,5 +124,5 @@ def main():
     eeg_analyzer = EEGAnalyzer(port=port, baud_rate=115200, buffer_size=1000)
     eeg_analyzer.run_analysis(duration=60)
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     main()
